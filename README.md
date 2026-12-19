@@ -1,2 +1,2 @@
 # LOAN-APPROVING-SYSTEM
-An end-to-end Machine Learning classification system that predicts loan approval decisions using applicant financial, demographic, and credit data. Built with Python, Pandas, Seaborn, and Scikit-learn to automate credit risk assessment and reduce manual evaluation bias.
+CreditWise Loan System is a supervised Machine Learning project designed to automate and optimize the loan approval process. By analyzing historical applicant data—such as credit score, income, debt-to-income (DTI) ratio, and employment details—the model predicts whether a loan application should be Approved or Rejected, helping financial institutions make faster, data-driven, and unbiased credit decisions.
